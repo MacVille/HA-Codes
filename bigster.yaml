@@ -1,0 +1,430 @@
+views:
+  - title: Home
+    sections:
+      - type: grid
+        cards:
+          - type: heading
+            heading: Neuer Abschnitt
+          - vehicle_image_type: url
+            status_image_type: none
+            layout_type: single
+            formatted_entities: true
+            show_location: true
+            show_mileage: true
+            show_car_state: false
+            show_info_icons: true
+            help_highlight: true
+            sections_order:
+              - title
+              - info_row_ty5frdb
+              - image
+              - info
+              - bar_0
+              - icon_row_y1hjqzu
+            bars:
+              - left_title: 0%
+                left_entity: ''
+                right_title: 100%
+                right_entity: ''
+                bar_color: 'var(--primary-color, #3498db)'
+                background_color: 'var(--card-background-color, #121212)'
+                border_color: 'var(--divider-color, #555555)'
+                left_title_color: 'var(--secondary-text-color, #999999)'
+                left_text_color: 'var(--primary-text-color, #ffffff)'
+                right_title_color: 'var(--secondary-text-color, #999999)'
+                right_text_color: 'var(--primary-text-color, #ffffff)'
+                limit_indicator_color: 'var(--error-color, #ff0000)'
+                left_title_size: 14
+                left_text_size: 14
+                right_title_size: 14
+                right_text_size: 14
+                percentage_text_size: 14
+                bar_size: thick
+                bar_radius: rounded-square
+                bar_style: flat
+                show_left: true
+                show_right: true
+                show_percentage: true
+                percentage_type: attribute
+                percentage_amount_entity: ''
+                percentage_total_entity: ''
+                alignment: space-between
+                width: '100'
+                use_gradient: true
+                gradient_display_mode: value_based
+                gradient_stops:
+                  - id: '1'
+                    position: 0
+                    color: '#ff0000'
+                  - id: stop-3
+                    position: 50
+                    color: '#ffa500'
+                  - id: '2'
+                    position: 100
+                    color: '#00ff00'
+                animation_entity: ''
+                animation_state: ''
+                animation_type: none
+                action_animation_entity: ''
+                action_animation_state: ''
+                action_animation: none
+                entity: sensor.bigster_rest_sprit_prozent
+                left_condition:
+                  type: none
+                  entity: ''
+                  state: ''
+                percentage_attribute: ''
+                percentage_template: >-
+                  {% set maxfuel = 50 %}
+
+                  {% set currentfuel =
+                  states('sensor.bigster_kraftstoffmenge')%} | float(1) 
+
+
+                  {{ ((currentfuel / maxfuel ) *100) }} %
+                right_condition:
+                  type: none
+                  entity: ''
+                  state: ''
+                show_left_title: true
+                show_left_value: true
+                show_right_title: true
+                show_right_value: true
+                bar_name: Rest Tank
+            icon_rows:
+              - id: y1hjqzu
+                width: '100'
+                alignment: center
+                vertical_alignment: center
+                spacing: none
+                columns: 0
+                icons:
+                  - entity: sensor.taglich_gefahrene_km
+                    icon_inactive: mdi:gauge
+                    icon_active: mdi:gauge
+                    color_inactive: var(--secondary-text-color)
+                    color_active: var(--primary-color)
+                    name_color_inactive: var(--primary-text-color)
+                    name_color_active: var(--primary-text-color)
+                    state_color_inactive: var(--secondary-text-color)
+                    state_color_active: var(--primary-text-color)
+                    inactive_state: 'off'
+                    active_state: 'on'
+                    inactive_template_mode: false
+                    active_template_mode: false
+                    inactive_template: ''
+                    active_template: ''
+                    active_state_text: ''
+                    inactive_state_text: ''
+                    show_state: true
+                    show_name: false
+                    show_name_active: true
+                    show_name_inactive: true
+                    show_state_active: true
+                    show_state_inactive: true
+                    show_units: true
+                    show_icon_active: true
+                    show_icon_inactive: true
+                    use_entity_color_for_icon: false
+                    use_entity_color_for_icon_active: false
+                    use_entity_color_for_icon_inactive: false
+                    use_entity_color_for_icon_background: false
+                    use_entity_color_for_container_background: false
+                    name: tägl. KM
+                    single_click_action: more-info
+                    on_click_action: more-info
+                    text_position: bottom
+                    vertical_alignment: center
+                    text_alignment: center
+                    icon_size: 24
+                    text_size: 14
+                    icon_background: none
+                    icon_background_color: var(--secondary-background-color)
+                    container_background: none
+                    container_background_color: var(--secondary-background-color)
+                    draggable: true
+                    dynamic_icon_template_mode: false
+                    dynamic_icon_template: ''
+                    dynamic_color_template_mode: false
+                    dynamic_color_template: ''
+                    action: ''
+                    service_data: {}
+                  - entity: sensor.wochentliche_gefahrene_km
+                    icon_inactive: mdi:gauge
+                    icon_active: mdi:gauge
+                    color_inactive: var(--secondary-text-color)
+                    color_active: var(--primary-color)
+                    name_color_inactive: var(--primary-text-color)
+                    name_color_active: var(--primary-text-color)
+                    state_color_inactive: var(--secondary-text-color)
+                    state_color_active: var(--primary-text-color)
+                    inactive_state: 'off'
+                    active_state: 'on'
+                    inactive_template_mode: false
+                    active_template_mode: false
+                    inactive_template: ''
+                    active_template: ''
+                    active_state_text: ''
+                    inactive_state_text: ''
+                    show_state: true
+                    show_name: false
+                    show_name_active: true
+                    show_name_inactive: true
+                    show_state_active: true
+                    show_state_inactive: true
+                    show_units: true
+                    show_icon_active: true
+                    show_icon_inactive: true
+                    use_entity_color_for_icon: false
+                    use_entity_color_for_icon_active: false
+                    use_entity_color_for_icon_inactive: false
+                    use_entity_color_for_icon_background: false
+                    use_entity_color_for_container_background: false
+                    single_click_action: more-info
+                    on_click_action: more-info
+                    text_position: bottom
+                    vertical_alignment: center
+                    text_alignment: center
+                    icon_size: 24
+                    text_size: 14
+                    icon_background: none
+                    icon_background_color: var(--secondary-background-color)
+                    container_background: none
+                    container_background_color: var(--secondary-background-color)
+                    draggable: true
+                    dynamic_icon_template_mode: false
+                    dynamic_icon_template: ''
+                    dynamic_color_template_mode: false
+                    dynamic_color_template: ''
+                    action: ''
+                    service_data: {}
+                    name: wöchtl. KM
+                  - entity: sensor.monatliche_gefahrene_km
+                    icon_inactive: mdi:gauge
+                    icon_active: mdi:gauge
+                    color_inactive: var(--secondary-text-color)
+                    color_active: var(--primary-color)
+                    name_color_inactive: var(--primary-text-color)
+                    name_color_active: var(--primary-text-color)
+                    state_color_inactive: var(--secondary-text-color)
+                    state_color_active: var(--primary-text-color)
+                    inactive_state: 'off'
+                    active_state: 'on'
+                    inactive_template_mode: false
+                    active_template_mode: false
+                    inactive_template: ''
+                    active_template: ''
+                    active_state_text: ''
+                    inactive_state_text: ''
+                    show_state: true
+                    show_name: false
+                    show_name_active: true
+                    show_name_inactive: true
+                    show_state_active: true
+                    show_state_inactive: true
+                    show_units: true
+                    show_icon_active: true
+                    show_icon_inactive: true
+                    use_entity_color_for_icon: false
+                    use_entity_color_for_icon_active: false
+                    use_entity_color_for_icon_inactive: false
+                    use_entity_color_for_icon_background: false
+                    use_entity_color_for_container_background: false
+                    name: mtl. KM
+                    single_click_action: more-info
+                    on_click_action: more-info
+                    text_position: bottom
+                    vertical_alignment: center
+                    text_alignment: center
+                    icon_size: 24
+                    text_size: 14
+                    icon_background: none
+                    icon_background_color: var(--secondary-background-color)
+                    container_background: none
+                    container_background_color: var(--secondary-background-color)
+                    draggable: true
+                    dynamic_icon_template_mode: false
+                    dynamic_icon_template: ''
+                    dynamic_color_template_mode: false
+                    dynamic_color_template: ''
+                    action: ''
+                    service_data: {}
+                  - entity: sensor.jahrlich_gefahrene_km
+                    icon_inactive: mdi:gauge
+                    icon_active: mdi:gauge
+                    color_inactive: var(--secondary-text-color)
+                    color_active: var(--primary-color)
+                    name_color_inactive: var(--primary-text-color)
+                    name_color_active: var(--primary-text-color)
+                    state_color_inactive: var(--secondary-text-color)
+                    state_color_active: var(--primary-text-color)
+                    inactive_state: 'off'
+                    active_state: 'on'
+                    inactive_template_mode: false
+                    active_template_mode: false
+                    inactive_template: ''
+                    active_template: ''
+                    active_state_text: ''
+                    inactive_state_text: ''
+                    show_state: true
+                    show_name: false
+                    show_name_active: true
+                    show_name_inactive: true
+                    show_state_active: true
+                    show_state_inactive: true
+                    show_units: true
+                    show_icon_active: true
+                    show_icon_inactive: true
+                    use_entity_color_for_icon: false
+                    use_entity_color_for_icon_active: false
+                    use_entity_color_for_icon_inactive: false
+                    use_entity_color_for_icon_background: false
+                    use_entity_color_for_container_background: false
+                    name: jährl. KM
+                    single_click_action: more-info
+                    on_click_action: more-info
+                    text_position: bottom
+                    vertical_alignment: center
+                    text_alignment: center
+                    icon_size: 24
+                    text_size: 14
+                    icon_background: none
+                    icon_background_color: var(--secondary-background-color)
+                    container_background: none
+                    container_background_color: var(--secondary-background-color)
+                    draggable: true
+                    dynamic_icon_template_mode: false
+                    dynamic_icon_template: ''
+                    dynamic_color_template_mode: false
+                    dynamic_color_template: ''
+                    action: ''
+                    service_data: {}
+                  - entity: sensor.gesamt_gefahrene_km
+                    icon_inactive: mdi:gauge
+                    icon_active: mdi:gauge
+                    color_inactive: var(--secondary-text-color)
+                    color_active: var(--primary-color)
+                    name_color_inactive: var(--primary-text-color)
+                    name_color_active: var(--primary-text-color)
+                    state_color_inactive: var(--secondary-text-color)
+                    state_color_active: var(--primary-text-color)
+                    inactive_state: 'off'
+                    active_state: 'on'
+                    inactive_template_mode: false
+                    active_template_mode: false
+                    inactive_template: ''
+                    active_template: ''
+                    active_state_text: ''
+                    inactive_state_text: ''
+                    show_state: true
+                    show_name: false
+                    show_name_active: true
+                    show_name_inactive: true
+                    show_state_active: true
+                    show_state_inactive: true
+                    show_units: true
+                    show_icon_active: true
+                    show_icon_inactive: true
+                    use_entity_color_for_icon: false
+                    use_entity_color_for_icon_active: false
+                    use_entity_color_for_icon_inactive: false
+                    use_entity_color_for_icon_background: false
+                    use_entity_color_for_container_background: false
+                    name: Gesamt KM
+                    single_click_action: more-info
+                    on_click_action: more-info
+                    text_position: bottom
+                    vertical_alignment: center
+                    text_alignment: center
+                    icon_size: 24
+                    text_size: 14
+                    icon_background: none
+                    icon_background_color: var(--secondary-background-color)
+                    container_background: none
+                    container_background_color: var(--secondary-background-color)
+                    draggable: true
+                    dynamic_icon_template_mode: false
+                    dynamic_icon_template: ''
+                    dynamic_color_template_mode: false
+                    dynamic_color_template: ''
+                    action: ''
+                    service_data: {}
+                    text_bold: false
+                confirmation_mode: false
+            type: custom:ultra-vehicle-card
+            title: Bigster 155 Hybrid
+            title_alignment: center
+            vehicle_image_width: 102
+            action_image_width: 100
+            show_units: true
+            action_image_type: none
+            location_entity: device_tracker.bigster_standort
+            mileage_entity: sensor.bigster_kilometerstand
+            action_image_priority: priority
+            vehicle_image: >-
+              https://cdn.imagin.studio/getImage?angle=22&billingTag=web&customer=carwow&make=dacia&modelFamily=bigster&modelVariant=sports-utility-vehicle&modelYear=2025&paintDescription=arktis-weiss&paintId=pspc0041&tailoring=carwow&width=800&zoomLevel=0&zoomType=fullscreen
+            location_text_size: 25
+            mileage_text_size: 25
+            title_size: 30
+            info_rows:
+              - id: ty5frdb
+                info_entities:
+                  - id: i58std5
+                    entity: device_tracker.bigster_standort
+                    name: Standort
+                    show_icon: true
+                    icon: mdi:map-marker-outline
+                    text_size: 20
+                    text_color: ''
+                    icon_size: 23
+                  - id: oks8f0u
+                    entity: sensor.bigster_kilometerstand
+                    name: KM
+                    show_icon: true
+                    icon: mdi:counter
+                    text_size: 25
+                    text_color: ''
+                alignment: center
+                spacing: none
+                vertical_alignment: center
+                allow_wrap: false
+            images:
+              - name: Vehicle Image
+                image_type: url
+                image: >-
+                  https://cdn.imagin.studio/getImage?angle=22&billingTag=web&customer=carwow&make=dacia&modelFamily=bigster&modelVariant=sports-utility-vehicle&modelYear=2025&paintDescription=arktis-weiss&paintId=pspc0041&tailoring=carwow&width=800&zoomLevel=0&zoomType=fullscreen
+                image_width: 102
+                priority: 0
+                id: op5ci3y
+                image_crop:
+                  top: -49
+                  right: 0
+                  bottom: -69
+                  left: 0
+            bar_row_alignment: center
+            image_priority_mode: order
+          - type: map
+            aspect_ratio: '16:9'
+            default_zoom: 8
+            entities:
+              - entity: device_tracker.bigster_standort
+            hours_to_show: 576
+            theme_mode: dark
+          - type: tile
+            entity: sensor.taglich_gefahrene_km
+          - type: tile
+            entity: sensor.wochentliche_gefahrene_km
+          - type: tile
+            entity: sensor.monatliche_gefahrene_km
+          - type: tile
+            entity: sensor.jahrlich_gefahrene_km
+          - type: tile
+            entity: sensor.gesamt_gefahrene_km
+            features_position: bottom
+            vertical: false
+            grid_options:
+              columns: 12
+              rows: 1
+    type: sections
+    max_columns: 4
+    cards: []
